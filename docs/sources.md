@@ -17,3 +17,7 @@
 | สโคปบน FPGA (Cornell ECE5760) | <https://people.ece.cornell.edu/land/courses/ece5760/FinalProjects/s2017/ijt5_jgf82_jls633/ijt5_jgf82_jls633/sillyscope/> |
 | เอกสารผู้ผลิตบอร์ด ES3C28P | <https://www.lcdwiki.com/2.8inch_ESP32-S3_Display_E32C28P/E32N28P> |
 | เอกสารชุมชนบอร์ด ES3C28P | <https://github.com/ngttai/esp32_s3_es3c28p> |
+
+## เฟิร์มแวร์ sweep_pwm (2026-12-29)
+- Espressif LEDC ESP32-S3 — PWM สูงสุด 40 MHz ที่ 1 บิต, นาฬิกา APB 80 MHz: <https://docs.espressif.com/projects/esp-idf/en/v5.5.4/esp32s3/api-reference/peripherals/ledc.html>
+- Espressif SoC Capabilities ESP32-S3 — F_sample = 5M / 2 / interval, interval ≥ 30 (= 83,333 ครั้ง/วินาที): <https://docs.espressif.com/projects/esp-idf/en/v5.5.4/esp32s3/api-reference/system/soc_caps.html>

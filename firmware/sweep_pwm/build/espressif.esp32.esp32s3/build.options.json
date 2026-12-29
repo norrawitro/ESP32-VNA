@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "runtime.tools.esp32s3-libs.path=/home/user/tools/t/libs/esp32s3-libs,runtime.tools.esp-x32.path=/home/user/tools/t/x/xtensa-esp-elf,runtime.tools.esptool_py.path=/home/user/tools/t/et/esptool-linux-amd64,runtime.tools.ctags.path=/home/user/tools/fakectags",
+  "fqbn": "espressif:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=16M,PSRAM=opi,PartitionScheme=app3M_fat9M_16MB",
+  "hardwareFolders": "/home/user/tools/ad/packages,/home/user/tools/au/hardware",
+  "otherLibrariesFolders": "/home/user/tools/au/libraries",
+  "sketchLocation": "/home/user/esp32-vna/firmware/sweep_pwm"
+}
